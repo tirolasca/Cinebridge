@@ -1,4 +1,4 @@
-# cinebridge · Recommendation & Crew Orchestration Service
+# Cinebridge · Recommendation & Crew Orchestration Service
 
 Microsserviço responsável por recomendar e orquestrar a formação de equipes
 técnicas para projetos audiovisuais na plataforma **cinebridge**. Dado um
