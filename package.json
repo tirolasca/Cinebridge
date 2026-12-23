@@ -21,7 +21,7 @@
     "docker:down": "docker compose down -v"
   },
   "dependencies": {
-    "fastify": "^5.12.1",
+    "fastify": "^5.12.6",
     "reflect-metadata": "^0.2.2",
     "typeorm": "^1.1.0",
     "pg": "^8.16.0"
